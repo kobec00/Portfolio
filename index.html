@@ -78,6 +78,7 @@
   <symbol id="i-arrow" viewBox="0 0 18 18"><path d="M5 13l8-8M6.5 5H13v6.5"/></symbol>
   <symbol id="i-right" viewBox="0 0 18 18"><path d="M3.5 9h11M10 4.5 14.5 9 10 13.5"/></symbol>
   <symbol id="i-down" viewBox="0 0 18 18"><path d="M9 3.5v11M4.5 10 9 14.5 13.5 10"/></symbol>
+  <symbol id="i-flake" viewBox="0 0 24 24"><path d="M12 2.5v19M3.8 7.25l16.4 9.5M3.8 16.75l16.4-9.5M9.5 4 12 6.5 14.5 4M9.5 20l2.5-2.5 2.5 2.5M4.4 10.2l3.4-.9-.9-3.4M19.6 13.8l-3.4.9.9 3.4M6.9 18.1l.9-3.4-3.4-.9M17.1 5.9l-.9 3.4 3.4.9"/></symbol>
 </svg>
 
 <!-- ═══════════ NAVIGATIE ═══════════ -->
@@ -333,6 +334,34 @@
           </div>
         </article>
       </div>
+
+      <!-- Snowflake: de iframe laadt pas na een klik, tot dan geen enkele request naar torproject.org -->
+      <article class="win win--pride flake" data-reveal data-flake aria-labelledby="flake-title">
+        <div class="finder-bar">
+          <span class="dots"><i></i><i></i><i></i></span>
+          <span class="finder-title">snowflake</span>
+        </div>
+        <div class="flake-body">
+          <div class="flake-copy">
+            <span class="app-ico ig-flake"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-flake"/></svg></span>
+            <h3 id="flake-title">Kennis zonder grenzen</h3>
+            <p>In veel landen wordt informatie geblokkeerd, onder andere over LGBTQ+-thema's, seksuele gezondheid en mensenrechten. Met <a href="https://snowflake.torproject.org/" target="_blank" rel="noopener">Snowflake</a> van het Tor Project wordt jouw browser een kleine brug waarlangs mensen daar toch het vrije internet bereiken. Klik op "help mee", zet de schakelaar in de widget aan en klaar: niets te installeren.</p>
+            <ul class="flake-notes">
+              <li><b>Alleen zolang dit tabblad open blijft.</b> Sluit je het, of klik je op stop, dan stopt het meteen.</li>
+              <li><b>Het gebruikt jouw bandbreedte.</b> Een stukje van je internetverbinding gaat naar de mensen die je helpt. Op mobiele data laat je het dus beter uit.</li>
+              <li><b>Pas na je klik.</b> Tot dan maakt deze site geen enkele verbinding met torproject.org.</li>
+            </ul>
+          </div>
+          <div class="flake-slot" data-flake-slot>
+            <div class="flake-idle">
+              <svg class="flake-art" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-flake"/></svg>
+              <button class="btn btn--blue" type="button" data-flake-on>help mee <svg aria-hidden="true"><use href="#i-right"/></svg></button>
+              <small>laadt de widget van torproject.org</small>
+            </div>
+          </div>
+        </div>
+        <p class="finder-status flake-status"><span data-flake-state role="status" aria-live="polite">widget niet geladen</span><button type="button" data-flake-off hidden>stop ✕</button></p>
+      </article>
     </div>
   </section>
 
