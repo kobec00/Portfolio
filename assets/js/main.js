@@ -577,6 +577,30 @@
     go(active);
   }
 
+  /* ── Snowflake: bubbel openklappen; de widget laadt pas bij de eerste keer openen ── */
+  const flake = $('[data-flake]');
+  if (flake) {
+    const pill = $('.flake-pill', flake);
+    const panel = $('.flake-panel', flake);
+    const slot = $('[data-flake-slot]', flake);
+    panel.inert = true;
+    pill.addEventListener('click', () => {
+      const open = !flake.classList.contains('is-open');
+      flake.classList.toggle('is-open', open);
+      pill.setAttribute('aria-expanded', String(open));
+      panel.inert = !open;
+      if (open && !slot.querySelector('iframe')) {
+        const f = document.createElement('iframe');
+        f.src = 'https://snowflake.torproject.org/embed.html';
+        f.width = 320; f.height = 240;
+        f.title = 'Snowflake-widget van het Tor Project';
+        f.setAttribute('scrolling', 'no');
+        f.referrerPolicy = 'no-referrer';
+        slot.replaceChildren(f);
+      }
+    });
+  }
+
   /* ── E-mailadres kopiëren ── */
   const toast = $('.toast');
   let toastTimer;
