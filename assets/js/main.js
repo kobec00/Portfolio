@@ -1,7 +1,7 @@
 /* ═══════════════════════════════════════════════════════════
    KOBE CORNELIS — gedeeld script (homepage + videopagina)
    klok · leeftijd · menu · onthullingen · hero (woord, melding, slepen)
-   · tijdlijn · Finder · berichten · filmstrook · snowflake · adres kopiëren
+   · tijdlijn · Finder · berichten · filmstrook · adres kopiëren
    ═══════════════════════════════════════════════════════════ */
 (function () {
   'use strict';
@@ -575,35 +575,6 @@
       go(active + dir);
     }, 3200);
     go(active);
-  }
-
-  /* ── Snowflake: widget pas laden na een klik (geen requests naar torproject.org vooraf) ── */
-  const flake = $('[data-flake]');
-  if (flake) {
-    const slot = $('[data-flake-slot]', flake);
-    const idle = slot.innerHTML;
-    const state = $('[data-flake-state]', flake);
-    const off = $('[data-flake-off]', flake);
-    const start = () => {
-      const f = document.createElement('iframe');
-      f.src = 'https://snowflake.torproject.org/embed.html';
-      f.width = 320; f.height = 240;
-      f.title = 'Snowflake-widget van het Tor Project';
-      f.setAttribute('scrolling', 'no');
-      f.referrerPolicy = 'no-referrer';
-      slot.replaceChildren(f);
-      state.textContent = 'widget geladen · zet hem aan in het venster, hij draait zolang dit tabblad open is';
-      off.hidden = false;
-      f.focus();
-    };
-    const stop = () => {
-      slot.innerHTML = idle;
-      state.textContent = 'gestopt · widget niet geladen';
-      off.hidden = true;
-      $('[data-flake-on]', slot).focus();
-    };
-    slot.addEventListener('click', e => { if (e.target.closest('[data-flake-on]')) start(); });
-    off.addEventListener('click', stop);
   }
 
   /* ── E-mailadres kopiëren ── */
