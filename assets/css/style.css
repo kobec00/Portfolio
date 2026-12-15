@@ -383,6 +383,24 @@ a.status:hover { color: #000; border-color: var(--ink-3); }
 .pillar h3 { font-size: 22px; font-weight: 500; line-height: 1.2; }
 .pillar p { color: var(--ink-2); text-wrap: pretty; }
 
+/* Snowflake: "kennis zonder grenzen" */
+.flake { max-width: 900px; margin: 88px auto 0; padding: 0; overflow: hidden; text-align: left; }
+.ig-flake { --ig: linear-gradient(#a9dcff, #4e8ff2); }
+.flake-body { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 36px; align-items: center; padding: 28px; background: #fff; border-top: 1px solid rgba(0, 0, 0, .14); }
+.flake-copy { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
+.flake-copy .app-ico { width: 46px; height: 46px; }
+.flake-copy h3 { font-size: clamp(24px, 3vw, 30px); font-weight: 500; line-height: 1.15; }
+.flake-copy > p { color: var(--ink-2); text-wrap: pretty; }
+.flake-copy a { color: #0a6fe6; font-weight: 500; }
+.flake-notes { display: grid; gap: 8px; margin-top: 4px; font-size: 14.5px; line-height: 1.45; color: var(--ink-2); }
+.flake-notes li { position: relative; padding-left: 18px; text-wrap: pretty; }
+.flake-notes li::before { content: ""; position: absolute; left: 0; top: .55em; width: 8px; height: 8px; border-radius: 50%; background: var(--c, #4e8ff2); box-shadow: inset 0 0 0 .5px rgba(0, 0, 0, .25); }
+.flake-notes li:nth-child(2) { --c: #ff9f0a; }
+.flake-notes li:nth-child(3) { --c: #28c840; }
+.flake-notes b { font-weight: 600; color: #000; }
+.flake-slot { width: 320px; height: 240px; border-radius: 10px; overflow: hidden; background: #f3f3f5; box-shadow: inset 0 0 0 1px rgba(0, 0, 0, .08); }
+.flake-slot iframe { display: block; width: 320px; height: 240px; border: 0; }
+
 /* ── COMPETENTIES: instellingenpaneel ── */
 .skills { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); gap: 56px; align-items: start; }
 .skills-head { position: sticky; top: calc(var(--bar-h) + 32px); display: flex; flex-direction: column; align-items: flex-start; gap: 16px; }
@@ -818,6 +836,8 @@ button.switch.is-off::after { transform: none; transition-delay: 0s; }
   .pillars { grid-template-columns: 1fr; gap: 36px; margin-top: 56px; }
   .pillar, .pillar:first-child, .pillar:last-child { border-left: 0; padding: 0; flex-direction: row; gap: 16px; }
   .pillar .app-ico { margin: 0; }
+  .flake { margin-top: 64px; }
+  .flake-body { grid-template-columns: 1fr; justify-items: center; gap: 28px; }
   .finder-main { grid-template-columns: 1fr; }
   .finder-list { flex-direction: row; overflow-x: auto; border-right: 0; border-bottom: 1px solid var(--line); }
   .finder-list h3 { display: none; }
@@ -834,6 +854,7 @@ button.switch.is-off::after { transform: none; transition-delay: 0s; }
   .cert { grid-template-columns: 34px minmax(0, 1fr) 16px; }
   .cert-year { display: none; }
   .proj { grid-template-columns: 1fr; padding: 20px; gap: 24px; }
+  .flake-body { padding: 20px; }
   .tl { --rail: 12px; }
   .tl-item { grid-template-columns: 24px minmax(0, 1fr); }
   .tl-date { grid-column: 2; grid-row: 1; text-align: left; padding: 0 0 6px 10px; }
@@ -865,6 +886,7 @@ button.switch.is-off::after { transform: none; transition-delay: 0s; }
   .btn { font-size: 17px; }
   .btn--sm { font-size: 15px; }
   .dock { gap: 8px; }
+  .flake-slot, .flake-slot iframe { width: 100%; max-width: 320px; }
 }
 
 @media (prefers-reduced-motion: reduce) {

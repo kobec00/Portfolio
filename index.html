@@ -78,6 +78,7 @@
   <symbol id="i-arrow" viewBox="0 0 18 18"><path d="M5 13l8-8M6.5 5H13v6.5"/></symbol>
   <symbol id="i-right" viewBox="0 0 18 18"><path d="M3.5 9h11M10 4.5 14.5 9 10 13.5"/></symbol>
   <symbol id="i-down" viewBox="0 0 18 18"><path d="M9 3.5v11M4.5 10 9 14.5 13.5 10"/></symbol>
+  <symbol id="i-flake" viewBox="0 0 24 24"><path d="M12 2.5v19M3.8 7.25l16.4 9.5M3.8 16.75l16.4-9.5M9.5 4 12 6.5 14.5 4M9.5 20l2.5-2.5 2.5 2.5M4.4 10.2l3.4-.9-.9-3.4M19.6 13.8l-3.4.9.9 3.4M6.9 18.1l.9-3.4-3.4-.9M17.1 5.9l-.9 3.4 3.4.9"/></symbol>
 </svg>
 
 <!-- ═══════════ NAVIGATIE ═══════════ -->
@@ -333,6 +334,30 @@
           </div>
         </article>
       </div>
+
+      <!-- Snowflake: de widget staat standaard uit; lazy, dus hij laadt pas als je in de buurt scrollt -->
+      <article class="win win--pride flake" data-reveal aria-labelledby="flake-title">
+        <div class="finder-bar">
+          <span class="dots"><i></i><i></i><i></i></span>
+          <span class="finder-title">snowflake</span>
+        </div>
+        <div class="flake-body">
+          <div class="flake-copy">
+            <span class="app-ico ig-flake"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-flake"/></svg></span>
+            <h3 id="flake-title">Kennis zonder grenzen</h3>
+            <p>In veel landen wordt informatie geblokkeerd, onder andere over LGBTQ+-thema's, seksuele gezondheid en mensenrechten. Met <a href="https://snowflake.torproject.org/" target="_blank" rel="noopener">Snowflake</a> van het Tor Project wordt jouw browser een kleine brug waarlangs mensen daar toch het vrije internet bereiken. Zet de schakelaar in de widget aan en klaar: niets te installeren.</p>
+            <ul class="flake-notes">
+              <li><b>Alleen zolang dit tabblad open blijft.</b> Sluit je het of zet je de schakelaar uit, dan stopt het meteen.</li>
+              <li><b>Het gebruikt jouw bandbreedte.</b> Een stukje van je internetverbinding gaat naar de mensen die je helpt. Op mobiele data laat je het dus beter uit.</li>
+              <li><b>Niks zonder jouw klik.</b> De widget komt van torproject.org en staat standaard uit. Zolang jij hem niet aanzet, deelt hij niets.</li>
+            </ul>
+          </div>
+          <div class="flake-slot">
+            <iframe src="https://snowflake.torproject.org/embed.html" width="320" height="240" scrolling="no" loading="lazy" referrerpolicy="no-referrer" title="Snowflake-widget van het Tor Project"></iframe>
+          </div>
+        </div>
+        <p class="finder-status"><span>widget van torproject.org · staat standaard uit</span><a href="https://snowflake.torproject.org/" target="_blank" rel="noopener">meer over snowflake ↗</a></p>
+      </article>
     </div>
   </section>
 
