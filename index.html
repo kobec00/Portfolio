@@ -335,29 +335,31 @@
         </article>
       </div>
 
-      <!-- Snowflake: de widget staat standaard uit; lazy, dus hij laadt pas als je in de buurt scrollt -->
-      <article class="win win--pride flake" data-reveal aria-labelledby="flake-title">
-        <div class="finder-bar">
-          <span class="dots"><i></i><i></i><i></i></span>
-          <span class="finder-title">snowflake</span>
-        </div>
-        <div class="flake-body">
-          <div class="flake-copy">
-            <span class="app-ico ig-flake"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-flake"/></svg></span>
-            <h3 id="flake-title">Kennis zonder grenzen</h3>
-            <p>In veel landen wordt informatie geblokkeerd, onder andere over LGBTQ+-thema's, seksuele gezondheid en mensenrechten. Met <a href="https://snowflake.torproject.org/" target="_blank" rel="noopener">Snowflake</a> van het Tor Project wordt jouw browser een kleine brug waarlangs mensen daar toch het vrije internet bereiken. Zet de schakelaar in de widget aan en klaar: niets te installeren.</p>
-            <ul class="flake-notes">
-              <li><b>Alleen zolang dit tabblad open blijft.</b> Sluit je het of zet je de schakelaar uit, dan stopt het meteen.</li>
-              <li><b>Het gebruikt jouw bandbreedte.</b> Een stukje van je internetverbinding gaat naar de mensen die je helpt. Op mobiele data laat je het dus beter uit.</li>
-              <li><b>Niks zonder jouw klik.</b> De widget komt van torproject.org en staat standaard uit. Zolang jij hem niet aanzet, deelt hij niets.</li>
-            </ul>
+      <!-- Snowflake: compacte bubbel; de widget laadt pas als iemand hem openklapt -->
+      <div class="flake" data-flake>
+        <button class="flake-pill" type="button" aria-expanded="false" aria-controls="flake-panel">
+          <span class="app-ico ig-flake"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-flake"/></svg></span>
+          <span class="flake-pill-txt"><b>kennis zonder grenzen</b><small>help censuur omzeilen vanuit je browser</small></span>
+          <svg class="flake-chev" viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg>
+        </button>
+        <div class="flake-panel" id="flake-panel">
+          <div class="flake-inner">
+            <div class="win win--pride flake-win">
+              <div class="flake-body">
+                <div class="flake-copy">
+                  <p>In veel landen wordt informatie geblokkeerd, onder andere over LGBTQ+-thema's, seksuele gezondheid en mensenrechten. Met <a href="https://snowflake.torproject.org/" target="_blank" rel="noopener">Snowflake</a> van het Tor Project wordt jouw browser een kleine brug waarlangs mensen daar toch het vrije internet bereiken. Zet de schakelaar in de widget aan en klaar: niets te installeren.</p>
+                  <ul class="flake-notes">
+                    <li><b>Alleen zolang dit tabblad open blijft.</b> Sluit je het of zet je de schakelaar uit, dan stopt het meteen.</li>
+                    <li><b>Het gebruikt jouw bandbreedte.</b> Op mobiele data laat je het dus beter uit.</li>
+                    <li><b>Pas als je dit openklapt.</b> Tot dan maakt deze site geen verbinding met torproject.org. De widget zelf staat standaard uit.</li>
+                  </ul>
+                </div>
+                <div class="flake-slot" data-flake-slot><a href="https://snowflake.torproject.org/" target="_blank" rel="noopener">snowflake op torproject.org ↗</a></div>
+              </div>
+            </div>
           </div>
-          <div class="flake-slot">
-            <iframe src="https://snowflake.torproject.org/embed.html" width="320" height="240" scrolling="no" loading="lazy" referrerpolicy="no-referrer" title="Snowflake-widget van het Tor Project"></iframe>
-          </div>
         </div>
-        <p class="finder-status"><span>widget van torproject.org · staat standaard uit</span><a href="https://snowflake.torproject.org/" target="_blank" rel="noopener">meer over snowflake ↗</a></p>
-      </article>
+      </div>
     </div>
   </section>
 
